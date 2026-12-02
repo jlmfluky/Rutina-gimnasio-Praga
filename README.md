@@ -59,7 +59,7 @@ Abre `http://localhost:8000` en el navegador.
 | `index.html` | Toda la app (HTML, CSS y JavaScript) |
 | `manifest.webmanifest` | Datos para instalar la app |
 | `sw.js` | Service worker. Guarda los archivos para uso sin conexión |
-| `logo.png` | Logo de Estudio Praga Gimnasio Madrid (cabecera de la app) |
+| `logo.png` | Logo de la app (cabecera) |
 | `icon-180.png`, `icon-192.png`, `icon-512.png` | Iconos |
 
 ## Cambiar tu rutina
@@ -109,6 +109,3 @@ Licencia MIT. Mira el archivo [LICENSE](LICENSE).
 
 Copyright (c) 2026 José Luis Martínez Fueyo
 
-### Logo
-
-El logo (`logo.png`) pertenece a Estudio Praga Gimnasio Madrid. No está cubierto por la licencia MIT. Úsalo solo con permiso del gimnasio. Si reutilizas el código, cambia el logo y los iconos por los tuyos.
